@@ -22,6 +22,7 @@ const legacyScripts = [
   'weapon-loadout.js',
   'field-interactions.js',
   'joystick-visual-fix.js',
+  'floating-joystick.js',
   'start-fix.js'
 ];
 
