@@ -7,7 +7,7 @@
   zone.style.cssText = 'position:absolute;z-index:5;touch-action:none;';
   shell.appendChild(zone);
   joy.style.transition = 'opacity .15s';
-  joy.style.opacity = '.55';
+  joy.style.opacity = '.8';
   let activeId = null;
   function layout() {
     const s = shell.getBoundingClientRect();
@@ -21,7 +21,7 @@
     joy.style.left = '';
     joy.style.top = '';
     joy.style.bottom = '';
-    joy.style.opacity = '.55';
+    joy.style.opacity = '.8';
   }
   zone.addEventListener('pointerdown', function (e) {
     if (activeId !== null) return;

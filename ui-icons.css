@@ -1,0 +1,36 @@
+/* Frontier Ashes UI skin.
+   Art: Kenney "Mobile Controls" (style G) and Kenney "Game Icons" - CC0.
+   The fire stick is intentionally left untouched. */
+
+/* Left joystick: plain pad + nub */
+.joystick{background:url(assets-ui/joystick_pad.png) center/100% 100% no-repeat;border:0;box-shadow:none;border-radius:50%}
+.joy-ring{display:none}
+#stick{background:url(assets-ui/joystick_nub.png) center/100% 100% no-repeat;border:0;box-shadow:none}
+
+/* HUD buttons and the Reload / Dodge / Swap buttons: pack art + one icon each */
+.hud-btn,.action:not(.shoot){position:relative;font-size:0;color:transparent;border:0;box-shadow:none;background-color:transparent;background-repeat:no-repeat;background-position:center;background-size:100% 100%}
+.hud-btn{background-image:url(assets-ui/button_square.png);border-radius:8px}
+.action:not(.shoot){background-image:url(assets-ui/button_circle.png);border-radius:50%}
+.hud-btn::before,.action:not(.shoot)::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:center/54% auto no-repeat;pointer-events:none}
+
+#reload::before{background-image:url(assets-ui/icon_reload.png)}
+#dodge::before{background-image:url(assets-ui/icon_dash.png)}
+#swap-weapon::before{background-image:url(assets-ui/icon_swap.png)}
+#inventory-btn::before{background-image:url(assets-ui/icon_inventory.png)}
+#gun-loadout-btn::before{background-image:url(assets-ui/icon_weapon.png)}
+#pause-btn::before{background-image:url(assets-ui/icon_pause.png)}
+#fullscreen-btn::before{background-image:url(assets-ui/icon_expand.png)}
+:fullscreen #fullscreen-btn::before{background-image:url(assets-ui/icon_collapse.png)}
+:-webkit-full-screen #fullscreen-btn::before{background-image:url(assets-ui/icon_collapse.png)}
+#fullscreen-btn svg,#swap-weapon svg{display:none}
+
+/* Dodge: icon when ready, countdown number while cooling down */
+#dodge{display:flex;align-items:center;justify-content:center}
+#dodge.cooling{font-size:22px;font-weight:900;color:#fff;text-shadow:0 2px #000}
+#dodge.cooling::before{opacity:0}
+
+/* Tidy spacing on normal-width phones (small screens keep their own tighter rules) */
+@media (min-width:701px){
+  .hud-right{gap:8px}
+  .hud-btn{width:40px;height:40px}
+}

@@ -52,7 +52,7 @@
     showMessage('No second gun — loot one first');return false;
   }
   window.FrontierAshesQuickSwap=quickSwap;
-  const swapActions=document.getElementById('actions'),swapDodge=document.getElementById('dodge');
+  const swapActions=document.getElementById('actions'),swapDodge=document.getElementById('reload');
   if(swapActions&&swapDodge){
     const sb=document.createElement('button');
     sb.type='button';sb.id='swap-weapon';sb.className='action small';sb.setAttribute('aria-label','Swap weapon');
